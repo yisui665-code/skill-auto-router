@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "skill-auto-router": {
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "~/.skill-auto-router/runtime/scripts/route_hook.py",
+        "--mcp"
+      ]
+    }
+  }
+}

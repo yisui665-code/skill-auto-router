@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "BeforeAgent": [
+      {
+        "name": "skill-auto-router",
+        "type": "command",
+        "command": "python3 -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --agent gemini",
+        "timeout": 10000
+      }
+    ]
+  }
+}

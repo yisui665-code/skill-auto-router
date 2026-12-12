@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --agent workbuddy",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Read|read_file|View|Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --agent workbuddy",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

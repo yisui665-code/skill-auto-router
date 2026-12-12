@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "mutually_exclusive_groups": {
+    "game_engine": [
+      "godot",
+      "unity",
+      "unreal",
+      "bevy",
+      "roblox",
+      "phaser",
+      "love2d",
+      "defold",
+      "ebitengine"
+    ]
+  },
+  "domain_keywords": {
+    "godot": ["godot", "gdscript", "tilemaplayer", "tscn", "tres", "is_on_floor"],
+    "unity": ["unity", "monobehaviour", "scriptableobject", "unity3d", "il2cpp", "urp", "hdrp"],
+    "unreal": ["unreal", "ue5", "ue4", "blueprint", "niagara", "uproject", "nanite"],
+    "bevy": ["bevy", "ecs", "cargo"],
+    "rust": ["rust", "cargo", "crate", "borrow checker"],
+    "roblox": ["roblox", "luau", "humanoid", "remoteevent", "datastore"],
+    "phaser": ["phaser", "phaser3", "phaser4"],
+    "pixijs": ["pixi", "pixijs"],
+    "love2d": ["love2d", "love.load", "love.update"],
+    "defold": ["defold", "collection", "msg.post"],
+    "ebitengine": ["ebiten", "ebitengine"],
+    "go": ["golang", "go.mod", "goroutine"],
+    "blender": ["blender", "bpy", "cycles", "eevee", "geometry nodes", "rigify", "sculpt"],
+    "3d": ["3d", "mesh", "shader", "gltf", "glb", "fbx", "usd", "threejs", "webgl"],
+    "threejs": ["threejs", "three.js", "r3f", "fiber", "webgl", "gltf"],
+    "remotion": ["remotion", "usecurrentframe", "composition"],
+    "hyperframes": ["hyperframes", "hyperframe"],
+    "video": ["video", "ffmpeg", "timeline", "caption", "subtitle", "mp4", "render"],
+    "frontend": ["css", "html", "dom", "browser", "layout", "ui", "ux", "component", "responsive"],
+    "react": ["react", "jsx", "tsx", "hook", "usestate", "useeffect"],
+    "nextjs": ["nextjs", "next.js", "app router", "rsc", "server action"],
+    "gsap": ["gsap", "scrolltrigger", "splittext", "timeline"],
+    "framer-motion": ["framer", "framer-motion", "motion/react"],
+    "tailwind": ["tailwind", "tailwindcss"],
+    "python": ["python", "pytest", "pyproject", "pip", "virtualenv"],
+    "manim": ["manim", "manimgx", "3b1b"],
+    "pygame": ["pygame"],
+    "docker": ["docker", "dockerfile", "container", "compose"],
+    "gamedev": ["game", "gameplay", "fps", "rpg", "roguelike", "platformer", "physics", "hud", "shader"]
+  },
+  "file_signals": [
+    {
+      "files": ["project.godot"],
+      "globs": ["*.gd", "*.tscn"],
+      "domains": { "godot": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": ["ProjectSettings/ProjectVersion.txt"],
+      "globs": ["Assets/*.meta", "*.unity"],
+      "domains": { "unity": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": [],
+      "globs": ["*.uproject"],
+      "domains": { "unreal": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": ["game.project"],
+      "globs": ["*.collection"],
+      "domains": { "defold": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": ["conf.lua", "main.lua"],
+      "require_all_files": true,
+      "globs": [],
+      "domains": { "love2d": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": ["default.project.json"],
+      "globs": ["*.rbxl", "*.rbxlx"],
+      "domains": { "roblox": 1.0, "gamedev": 0.45 }
+    },
+    {
+      "files": [],
+      "globs": ["*.blend"],
+      "domains": { "blender": 1.0, "3d": 0.5 }
+    },
+    {
+      "files": ["Dockerfile", "docker-compose.yml", "docker-compose.yaml", "compose.yml", "compose.yaml"],
+      "globs": [],
+      "domains": { "docker": 0.8 }
+    }
+  ],
+  "package_json_deps": {
+    "react": { "react": 0.85, "frontend": 0.45 },
+    "next": { "nextjs": 1.0, "react": 0.7, "frontend": 0.45 },
+    "three": { "threejs": 1.0, "3d": 0.6, "frontend": 0.35 },
+    "@react-three/fiber": { "threejs": 1.0, "3d": 0.6, "react": 0.5 },
+    "remotion": { "remotion": 1.0, "video": 0.55, "react": 0.4 },
+    "@remotion/cli": { "remotion": 1.0, "video": 0.55 },
+    "hyperframes": { "hyperframes": 1.0, "video": 0.55 },
+    "@hyperframes/cli": { "hyperframes": 1.0, "video": 0.55 },
+    "phaser": { "phaser": 1.0, "gamedev": 0.5, "frontend": 0.3 },
+    "pixi.js": { "pixijs": 1.0, "gamedev": 0.45, "frontend": 0.3 },
+    "gsap": { "gsap": 1.0, "frontend": 0.45 },
+    "framer-motion": { "framer-motion": 1.0, "react": 0.5, "frontend": 0.4 },
+    "motion": { "framer-motion": 0.9, "frontend": 0.4 },
+    "tailwindcss": { "tailwind": 0.9, "frontend": 0.45 }
+  },
+  "cargo_toml_deps": {
+    "bevy": { "bevy": 1.0, "rust": 0.7, "gamedev": 0.5 },
+    "_default": { "rust": 0.8 }
+  },
+  "go_mod_deps": {
+    "hajimehoshi/ebiten": { "ebitengine": 1.0, "go": 0.7, "gamedev": 0.5 },
+    "_default": { "go": 0.8 }
+  },
+  "python_deps": {
+    "manim": { "manim": 1.0, "video": 0.45, "python": 0.5 },
+    "manimgx": { "manim": 1.0, "video": 0.45, "python": 0.5 },
+    "pygame": { "pygame": 1.0, "gamedev": 0.5, "python": 0.5 },
+    "pygame-ce": { "pygame": 1.0, "gamedev": 0.5, "python": 0.5 },
+    "_default": { "python": 0.6 }
+  }
+}

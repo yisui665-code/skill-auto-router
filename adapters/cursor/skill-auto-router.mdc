@@ -1,0 +1,15 @@
+---
+description: Route specialized tasks to matching local Agent Skills before acting
+alwaysApply: true
+---
+
+# Skill Auto Router (Cursor Rule)
+
+When the user requests a specialized task (UI/animation polish, 3D/Blender, video production, game development, debugging, security audit, testing, or custom project workflows):
+
+1. Check relevant installed local skills via the `route_skills` MCP tool (if configured) or run:
+   ```bash
+   python3 -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --query "<user task>" --cwd "<workspace>"
+   ```
+2. Evaluate the returned candidates. Only read `SKILL.md` for candidates that genuinely match the user's real intent.
+3. Ignore irrelevant candidates or skip routing completely if the user says `no-skill` / `不用 skill`.

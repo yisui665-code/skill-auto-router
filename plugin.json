@@ -1,0 +1,5 @@
+{
+  "name": "skill-auto-router",
+  "version": "2.0.0",
+  "description": "Universal zero-dependency local Skill auto-router with workspace awareness, usage feedback weighting, optional semantic rerank, multi-agent hooks, and stdio MCP server."
+}

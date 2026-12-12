@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Router runtime caches & local user state
+.cache/
+skill_index.json
+skill_embeddings.json
+usage_stats.json
+session_state.json
+router.log
+*.bak
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

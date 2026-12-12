@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "python3 -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --agent cursor",
+        "timeout": 5000
+      }
+    ]
+  }
+}

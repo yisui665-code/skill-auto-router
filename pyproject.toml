@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-auto-router"
+version = "2.0.0"
+description = "Universal zero-dependency local Skill auto-router with workspace awareness, feedback weighting, optional semantic rerank, multi-agent hooks, and stdio MCP server."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+  { name = "skill-auto-router contributors" }
+]
+keywords = [
+  "ai-agent",
+  "agent-skills",
+  "skill-router",
+  "claude-code",
+  "antigravity",
+  "cursor",
+  "codex",
+  "gemini-cli",
+  "workbuddy",
+  "qwen-code",
+  "kimi",
+  "trae",
+  "mcp"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yisui665-code/skill-auto-router"
+Repository = "https://github.com/yisui665-code/skill-auto-router"
+Issues = "https://github.com/yisui665-code/skill-auto-router/issues"
+
+[project.scripts]
+skill-auto-router = "skill_router.cli:main"
+skill-router = "skill_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+skill_router = ["data/*.json"]

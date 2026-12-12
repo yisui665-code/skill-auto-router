@@ -1,0 +1,12 @@
+{
+  "skill-auto-router": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python -X utf8 scripts/route_hook.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

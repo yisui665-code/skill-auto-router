@@ -1,0 +1,16 @@
+{
+  "disableAllHooks": false,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -X utf8 ~/.skill-auto-router/runtime/scripts/route_hook.py --agent qwen",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

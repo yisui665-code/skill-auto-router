@@ -1,0 +1,10 @@
+{
+  "name": "skill-auto-router",
+  "version": "2.0.0",
+  "description": "Automatic bilingual local Skill router with workspace awareness, usage preference weighting, and optional semantic rerank.",
+  "author": {
+    "name": "skill-auto-router contributors"
+  },
+  "hooks": "./adapters/claude/hooks.json",
+  "skills": "./skills"
+}

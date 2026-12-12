@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -X utf8 ${CLAUDE_PLUGIN_ROOT}/scripts/route_hook.py --agent claude",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Read|Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -X utf8 ${CLAUDE_PLUGIN_ROOT}/scripts/route_hook.py --agent claude",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
